@@ -1,0 +1,24 @@
+{
+  "flooding": [
+    "normandy",
+    "veneto",
+    "bavaria",
+    "kosice",
+    "andalusia"
+  ],
+  "storm": [
+    "normandy",
+    "basque_country",
+    "bavaria",
+    "zeeland",
+    "wallonia",
+    "andalusia"
+  ],
+  "wildfire": [
+    "andalusia",
+    "alentejo"
+  ],
+  "heatwave": [
+    "bavaria"
+  ]
+}
