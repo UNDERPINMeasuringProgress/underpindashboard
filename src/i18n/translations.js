@@ -4,6 +4,7 @@
 // languages so nothing silently falls back to English.
 
 import { EXTRA_TRANSLATIONS } from './translations.extra.js'
+import { HOME_TRANSLATIONS } from './translations.home.js'
 
 export const LANGUAGES = [
   { code: 'EN', label: 'English', dir: 'ltr' },
@@ -6800,6 +6801,6 @@ function deepMergeTranslations(base, extra) {
 export const TRANSLATIONS = Object.fromEntries(
   Object.entries(BASE_TRANSLATIONS).map(([lang, dict]) => [
     lang,
-    deepMergeTranslations(dict, EXTRA_TRANSLATIONS[lang]),
+    deepMergeTranslations(deepMergeTranslations(dict, EXTRA_TRANSLATIONS[lang]), HOME_TRANSLATIONS[lang]),
   ]),
 )

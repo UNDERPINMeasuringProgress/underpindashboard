@@ -7,7 +7,6 @@ import DashboardOverview from './pages/DashboardOverview.jsx'
 import DashboardMapView from './pages/DashboardMapView.jsx'
 import DashboardCompare from './pages/DashboardCompare.jsx'
 import DashboardAlerts from './pages/DashboardAlerts.jsx'
-import DashboardReports from './pages/DashboardReports.jsx'
 import DashboardData from './pages/DashboardData.jsx'
 import DashboardShell from './components/DashboardShell.jsx'
 import CarbonFootprintBadge from './components/CarbonFootprintBadge.jsx'
@@ -20,7 +19,6 @@ function DashboardRoute({ page }) {
   if (page === 'map') return <DashboardMapView />
   if (page === 'compare') return <DashboardCompare />
   if (page === 'alerts') return <DashboardAlerts />
-  if (page === 'reports') return <DashboardReports />
   if (page === 'data') return <DashboardData />
   const { t } = useLanguage()
   return (
@@ -30,7 +28,7 @@ function DashboardRoute({ page }) {
   )
 }
 
-const DASHBOARD_PAGES = ['overview', 'map', 'compare', 'alerts', 'reports', 'data', 'export', 'help']
+const DASHBOARD_PAGES = ['overview', 'map', 'compare', 'alerts', 'data', 'export', 'help']
 
 // Translates a URL path into { view, dashboardPage } so the browser's
 // back/forward buttons (popstate) and a fresh page load both land on the

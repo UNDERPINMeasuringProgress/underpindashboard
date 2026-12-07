@@ -5,7 +5,7 @@ import { IconReport, IconUsers, IconFilter, IconMap, IconGrid, IconArrowsExchang
 
 // One icon per guide step / dashboard page, in the same order as the texts.
 const STEP_ICONS = [IconReport, IconUsers, IconFilter, IconMap]
-const CONTAINS_ICONS = [IconGrid, IconMap, IconArrowsExchange, IconBell, IconReport, IconDatabase]
+const CONTAINS_ICONS = [IconGrid, IconMap, IconArrowsExchange, IconBell, IconDatabase]
 
 // Public home: the indicators loaded in the dashboard, one text box each.
 function CriteriaPage({ onLoginClick }) {

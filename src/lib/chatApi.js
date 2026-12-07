@@ -59,7 +59,7 @@ const FAQ = [
   },
   {
     keywords: ['report'],
-    reply: 'The Reports page links to Copernicus publications (such as the European State of the Climate) and to EIOPA and EM-DAT pages on insurance and disaster losses.',
+    reply: 'The Data page describes each indicator: provider, spatial scale, time coverage, licence and how it is calculated. Copernicus publications such as the European State of the Climate are on climate.copernicus.eu.',
   },
 ]
 
