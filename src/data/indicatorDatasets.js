@@ -60,7 +60,7 @@ export const INDICATOR_DATASETS = {
       datasetName: '2m temperature (ERA5-Land)',
       datasetId: 'reanalysis-era5-land-monthly-means',
       description:
-        'Monthly mean 2 m air temperature from the ERA5-Land reanalysis, averaged over each pilot region (land cells only) and summarised as annual and June-August means.',
+        'Monthly mean 2 m air temperature from the ERA5-Land reanalysis, averaged over each pilot region (land cells only) and summarised as the June-August (summer) mean, the period that matters for heatwaves.',
       provider: 'Copernicus Climate Change Service (C3S), ECMWF',
       responsibleOrg: 'ECMWF / C3S',
       version: 'ERA5-Land',
@@ -95,7 +95,7 @@ export const INDICATOR_DATASETS = {
       adaptationTheme: 'Heat Risk Monitoring',
       unit: '°C',
       calculationMethod:
-        'Area-weighted mean of monthly 2 m air temperature over the land cells inside the region box; annual mean and June–August mean per year',
+        'Area-weighted mean of monthly 2 m air temperature over the land cells inside the region box, then the mean of June, July and August for each year',
       relatedSdgs: 'SDG 13',
       relatedMission: 'Climate Adaptation',
     },

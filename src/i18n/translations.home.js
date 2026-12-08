@@ -36,8 +36,8 @@ export const HOME_TRANSLATIONS = {
         air_temperature: {
           tags: ['Hazard indicator', 'Heatwave', '°C'],
           measures:
-            'Monthly mean air temperature 2 m above the surface, averaged over each pilot region (land only) and summarised as annual and June–August means. It is the area-weighted mean of the monthly values.',
-          how: 'Rising annual and summer means indicate a growing heat hazard for health, energy demand and agriculture. The values are regional averages, so peaks in cities and valleys are higher than shown.',
+            'Monthly mean air temperature 2 m above the surface, averaged over each pilot region (land only) and summarised as the June–August (summer) mean, the period that matters for heatwaves. It is the area-weighted mean of the monthly values.',
+          how: 'Rising summer (June–August) means indicate a growing heat hazard for health, energy demand and agriculture. The values are regional averages, so peaks in cities and valleys are higher than shown.',
           source:
             'ERA5-Land reanalysis from the Copernicus Climate Change Service (ECMWF), on a 0.1° grid (about 9 km), covering 2000–2023 in this dashboard and updated monthly at the source. Free to use under the Licence to use Copernicus Products (DOI 10.24381/cds.68d2bb30).',
           limits:
@@ -135,8 +135,8 @@ export const HOME_TRANSLATIONS = {
         air_temperature: {
           tags: ['Indicateur d’aléa', 'Vague de chaleur', '°C'],
           measures:
-            'Température moyenne mensuelle de l’air à 2 m au-dessus du sol, moyennée sur chaque région pilote (terres uniquement) et résumée en moyennes annuelles et de juin à août. C’est la moyenne pondérée par la surface des valeurs mensuelles.',
-          how: 'Des moyennes annuelles et estivales en hausse indiquent un aléa de chaleur croissant pour la santé, la demande d’énergie et l’agriculture. Ce sont des moyennes régionales : les pics en ville et dans les vallées sont plus élevés.',
+            'Température moyenne mensuelle de l’air à 2 m au-dessus du sol, moyennée sur chaque région pilote (terres uniquement) et résumée en moyenne de juin à août (été), la période qui compte pour les vagues de chaleur. C’est la moyenne pondérée par la surface des valeurs mensuelles.',
+          how: 'Des moyennes estivales (juin à août) en hausse indiquent un aléa de chaleur croissant pour la santé, la demande d’énergie et l’agriculture. Ce sont des moyennes régionales : les pics en ville et dans les vallées sont plus élevés.',
           source:
             'Réanalyse ERA5-Land du service Copernicus sur le changement climatique (ECMWF), sur une grille de 0,1° (environ 9 km), couvrant 2000–2023 dans ce tableau de bord et mise à jour chaque mois à la source. Libre d’utilisation sous la licence d’utilisation des produits Copernicus (DOI 10.24381/cds.68d2bb30).',
           limits:
@@ -234,8 +234,8 @@ export const HOME_TRANSLATIONS = {
         air_temperature: {
           tags: ['Indicador de peligro', 'Ola de calor', '°C'],
           measures:
-            'Temperatura media mensual del aire a 2 m sobre la superficie, promediada en cada región piloto (solo tierra) y resumida en medias anuales y de junio a agosto. Es la media ponderada por superficie de los valores mensuales.',
-          how: 'Medias anuales y estivales al alza indican un peligro de calor creciente para la salud, la demanda de energía y la agricultura. Son medias regionales, así que los picos en ciudades y valles son más altos.',
+            'Temperatura media mensual del aire a 2 m sobre la superficie, promediada en cada región piloto (solo tierra) y resumida en la media de junio a agosto (verano), el periodo que importa para las olas de calor. Es la media ponderada por superficie de los valores mensuales.',
+          how: 'Medias estivales (junio a agosto) al alza indican un peligro de calor creciente para la salud, la demanda de energía y la agricultura. Son medias regionales, así que los picos en ciudades y valles son más altos.',
           source:
             'Reanálisis ERA5-Land del Servicio de Cambio Climático de Copernicus (ECMWF), en una malla de 0,1° (unos 9 km), que cubre 2000–2023 en este panel y se actualiza cada mes en origen. De uso libre bajo la licencia de uso de productos Copernicus (DOI 10.24381/cds.68d2bb30).',
           limits:
@@ -333,8 +333,8 @@ export const HOME_TRANSLATIONS = {
         air_temperature: {
           tags: ['Indicatore di pericolo', 'Ondata di calore', '°C'],
           measures:
-            'Temperatura media mensile dell’aria a 2 m dal suolo, mediata su ogni regione pilota (solo terraferma) e riassunta in medie annuali e da giugno ad agosto. È la media ponderata per area dei valori mensili.',
-          how: 'Medie annuali ed estive in aumento indicano un pericolo di calore crescente per salute, domanda di energia e agricoltura. Sono medie regionali, quindi i picchi nelle città e nelle valli sono più alti.',
+            'Temperatura media mensile dell’aria a 2 m dal suolo, mediata su ogni regione pilota (solo terraferma) e riassunta nella media da giugno ad agosto (estate), il periodo che conta per le ondate di calore. È la media ponderata per area dei valori mensili.',
+          how: 'Medie estive (giugno–agosto) in aumento indicano un pericolo di calore crescente per salute, domanda di energia e agricoltura. Sono medie regionali, quindi i picchi nelle città e nelle valli sono più alti.',
           source:
             'Rianalisi ERA5-Land del Servizio Copernicus sul cambiamento climatico (ECMWF), su una griglia di 0,1° (circa 9 km), che copre 2000–2023 in questa dashboard e aggiornata ogni mese alla fonte. Uso libero secondo la licenza d’uso dei prodotti Copernicus (DOI 10.24381/cds.68d2bb30).',
           limits:
@@ -432,8 +432,8 @@ export const HOME_TRANSLATIONS = {
         air_temperature: {
           tags: ['Gefahrenindikator', 'Hitzewelle', '°C'],
           measures:
-            'Monatliche Mitteltemperatur der Luft in 2 m Höhe, gemittelt über jede Pilotregion (nur Land) und zusammengefasst als Jahresmittel und Mittel Juni–August. Es ist der flächengewichtete Mittelwert der Monatswerte.',
-          how: 'Steigende Jahres- und Sommermittel zeigen eine wachsende Hitzegefahr für Gesundheit, Energiebedarf und Landwirtschaft. Es sind Regionalmittel, daher liegen Spitzen in Städten und Tälern höher.',
+            'Monatliche Mitteltemperatur der Luft in 2 m Höhe, gemittelt über jede Pilotregion (nur Land) und zusammengefasst als Mittel Juni–August (Sommer), der für Hitzewellen entscheidenden Zeit. Es ist der flächengewichtete Mittelwert der Monatswerte.',
+          how: 'Steigende Sommermittel (Juni–August) zeigen eine wachsende Hitzegefahr für Gesundheit, Energiebedarf und Landwirtschaft. Es sind Regionalmittel, daher liegen Spitzen in Städten und Tälern höher.',
           source:
             'ERA5-Land-Reanalyse des Copernicus-Klimawandeldienstes (ECMWF), auf einem 0,1°-Gitter (etwa 9 km), in diesem Dashboard für 2000–2023 und an der Quelle monatlich aktualisiert. Frei nutzbar unter der Lizenz zur Nutzung von Copernicus-Produkten (DOI 10.24381/cds.68d2bb30).',
           limits:
@@ -531,8 +531,8 @@ export const HOME_TRANSLATIONS = {
         air_temperature: {
           tags: ['Δείκτης κινδύνου', 'Καύσωνας', '°C'],
           measures:
-            'Μηνιαία μέση θερμοκρασία αέρα σε ύψος 2 m από την επιφάνεια, με μέσο όρο σε κάθε πιλοτική περιοχή (μόνο ξηρά) και σύνοψη σε ετήσιους μέσους όρους και μέσους όρους Ιουνίου–Αυγούστου. Είναι ο σταθμισμένος ως προς την έκταση μέσος όρος των μηνιαίων τιμών.',
-          how: 'Ανοδικοί ετήσιοι και καλοκαιρινοί μέσοι όροι δείχνουν αυξανόμενο κίνδυνο καύσωνα για την υγεία, τη ζήτηση ενέργειας και τη γεωργία. Πρόκειται για περιφερειακούς μέσους όρους, άρα οι κορυφές σε πόλεις και κοιλάδες είναι υψηλότερες.',
+            'Μηνιαία μέση θερμοκρασία αέρα σε ύψος 2 m από την επιφάνεια, με μέσο όρο σε κάθε πιλοτική περιοχή (μόνο ξηρά) και σύνοψη στον μέσο όρο Ιουνίου–Αυγούστου (καλοκαίρι), την περίοδο που μετρά για τους καύσωνες. Είναι ο σταθμισμένος ως προς την έκταση μέσος όρος των μηνιαίων τιμών.',
+          how: 'Ανοδικοί καλοκαιρινοί μέσοι όροι (Ιούνιος–Αύγουστος) δείχνουν αυξανόμενο κίνδυνο καύσωνα για την υγεία, τη ζήτηση ενέργειας και τη γεωργία. Πρόκειται για περιφερειακούς μέσους όρους, άρα οι κορυφές σε πόλεις και κοιλάδες είναι υψηλότερες.',
           source:
             'Επανανάλυση ERA5-Land της Υπηρεσίας Κλιματικής Αλλαγής Copernicus (ECMWF), σε πλέγμα 0,1° (περίπου 9 km), που καλύπτει 2000–2023 σε αυτόν τον πίνακα και ενημερώνεται μηνιαία στην πηγή. Ελεύθερη χρήση με την Άδεια χρήσης προϊόντων Copernicus (DOI 10.24381/cds.68d2bb30).',
           limits:
@@ -630,8 +630,8 @@ export const HOME_TRANSLATIONS = {
         air_temperature: {
           tags: ['Indicator de pericol', 'Val de căldură', '°C'],
           measures:
-            'Temperatura medie lunară a aerului la 2 m deasupra suprafeței, mediată pe fiecare regiune-pilot (doar uscat) și rezumată ca medii anuale și iunie–august. Este media ponderată după suprafață a valorilor lunare.',
-          how: 'Mediile anuale și de vară în creștere indică un pericol de căldură tot mai mare pentru sănătate, cererea de energie și agricultură. Sunt medii regionale, deci vârfurile din orașe și din văi sunt mai ridicate.',
+            'Temperatura medie lunară a aerului la 2 m deasupra suprafeței, mediată pe fiecare regiune-pilot (doar uscat) și rezumată ca medie iunie–august (vară), perioada relevantă pentru valurile de căldură. Este media ponderată după suprafață a valorilor lunare.',
+          how: 'Mediile de vară (iunie–august) în creștere indică un pericol de căldură tot mai mare pentru sănătate, cererea de energie și agricultură. Sunt medii regionale, deci vârfurile din orașe și din văi sunt mai ridicate.',
           source:
             'Reanaliza ERA5-Land a Serviciului Copernicus pentru schimbări climatice (ECMWF), pe o grilă de 0,1° (aproximativ 9 km), cu date pentru 2000–2023 în acest tablou de bord și actualizată lunar la sursă. Utilizare liberă conform licenței de utilizare a produselor Copernicus (DOI 10.24381/cds.68d2bb30).',
           limits:

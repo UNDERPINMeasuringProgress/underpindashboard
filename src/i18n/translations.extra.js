@@ -235,7 +235,7 @@ export const EXTRA_TRANSLATIONS = {
             },
           },
           latest: {
-            air_temperature: 'Latest annual mean',
+            air_temperature: 'Latest summer mean (June–August)',
             precipitation: 'Latest annual total',
             soil_moisture: 'Latest annual mean',
             financial_absorption: 'Latest year with losses',
@@ -286,7 +286,7 @@ export const EXTRA_TRANSLATIONS = {
             unit: '°C',
             geographicScale: 'Regional (pilot regions)',
             dataSource: 'Copernicus Climate Change Service (C3S), "ERA5-Land monthly averaged data from 1950 to present"',
-            methodology: 'Area-weighted mean of the monthly "2m temperature" (converted from K to °C) over land cells in the region; annual and June–August means.',
+            methodology: 'Area-weighted mean of the monthly "2m temperature" (converted from K to °C) over land cells in the region, then the June–August (summer) mean for each year.',
           },
           precipitation: {
             definition: 'ERA5-Land variable "Total precipitation": accumulated liquid and frozen water (rain and snow) that falls to the surface, averaged over the region and shown per year.',
