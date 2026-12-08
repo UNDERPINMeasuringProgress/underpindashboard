@@ -599,4 +599,103 @@ export const HOME_TRANSLATIONS = {
       },
     },
   },
+
+  RO: {
+    indicatorsPage: {
+      subtitle:
+        'Există două moduri de a intra în tabloul de bord UNDERPIN. Această pagină este ghidul: cum funcționează tabloul de bord, ce conține și cum se citește fiecare indicator. A doua intrare este tabloul de bord în sine, disponibil după autentificare, unde explorați aceiași indicatori pe regiuni, pericole și perioade.',
+      listTitle: 'Indicatori',
+      listIntro: 'Selectați un indicator pentru a citi ce măsoară, ce arată datele, cum se interpretează și de unde provine.',
+      labels: {
+        measures: 'Ce măsoară',
+        shows: 'Ce arată datele',
+        read: 'Cum se citește',
+        source: 'De unde provine',
+        limits: 'Limite de care trebuie să țineți cont',
+        loading: 'Se încarcă…',
+        testData: '(date de test)',
+      },
+      gen: {
+        climate1:
+          'Sunt acoperite {n} regiuni din {from} până în {to}. În ultimul an, {name} variază de la {lo} în {loRegion} la {hi} în {hiRegion}.',
+        climate2: 'Tendința este pozitivă în {up} din {total} regiuni, între {min} și {max} pe deceniu.',
+        finance1:
+          'Evenimentele care raportează atât pierderile asigurate, cât și pe cele totale sunt rare, așa că majoritatea perechilor regiune-an sunt goale. Însumat pentru toate evenimentele: {list}.',
+        financeItem: '{hazard}: {n} evenimente, {r} regiuni, pondere asigurată {pct}%',
+        financeNone: '{hazard}: niciun eveniment cu ambele pierderi',
+        and: 'și',
+        hazards: { flood: 'inundații', storm: 'furtuni', wildfire: 'incendii de vegetație', heatwave: 'valuri de căldură' },
+      },
+      box: {
+        air_temperature: {
+          tags: ['Indicator de pericol', 'Val de căldură', '°C'],
+          measures:
+            'Temperatura medie lunară a aerului la 2 m deasupra suprafeței, mediată pe fiecare regiune-pilot (doar uscat) și rezumată ca medii anuale și iunie–august. Este media ponderată după suprafață a valorilor lunare.',
+          how: 'Mediile anuale și de vară în creștere indică un pericol de căldură tot mai mare pentru sănătate, cererea de energie și agricultură. Sunt medii regionale, deci vârfurile din orașe și din văi sunt mai ridicate.',
+          source:
+            'Reanaliza ERA5-Land a Serviciului Copernicus pentru schimbări climatice (ECMWF), pe o grilă de 0,1° (aproximativ 9 km), cu date pentru 2000–2023 în acest tablou de bord și actualizată lunar la sursă. Utilizare liberă conform licenței de utilizare a produselor Copernicus (DOI 10.24381/cds.68d2bb30).',
+          limits:
+            'Este o reanaliză de model, deci poate diferi de stațiile meteorologice locale. Sunt disponibile toate lunile, iar celulele marine sunt excluse. Încrederea este ridicată pentru tendințele regionale.',
+        },
+        precipitation: {
+          tags: ['Indicator de pericol', 'Secetă', 'mm pe an'],
+          measures:
+            'Precipitațiile totale pe an (și pentru iunie–august), mediate pe fiecare regiune-pilot (doar uscat) din valorile lunare ERA5-Land și însumate pe perioadă.',
+          how: 'Totaluri anuale mai mici și mai mulți ani secetoși indică presiune de secetă, în timp ce anii foarte ploioși indică pericol de inundații. Citiți-l împreună cu umiditatea solului, deoarece aceeași ploaie are efecte diferite în funcție de sol.',
+          source:
+            'Reanaliza ERA5-Land a Serviciului Copernicus pentru schimbări climatice (ECMWF), pe o grilă de 0,1° (aproximativ 9 km), cu date pentru 2000–2023 în acest tablou de bord și actualizată lunar la sursă. Utilizare liberă conform licenței de utilizare a produselor Copernicus (DOI 10.24381/cds.68d2bb30).',
+          limits:
+            'În reanalize, precipitațiile sunt mai puțin precise decât temperatura și pot diferi de datele pluviometrelor. Încrederea este medie spre ridicată pentru totalurile și tendințele regionale.',
+        },
+        soil_moisture: {
+          tags: ['Indicator de pericol', 'Secetă', 'm³/m³'],
+          measures:
+            'Conținutul volumetric de apă al stratului superior al solului (0–7 cm), mediat pe fiecare regiune-pilot (doar uscat) și rezumat ca medii anuale și iunie–august.',
+          how: 'Este proporția din stratul superior al solului ocupată de apă. O scădere persistentă semnalează secetă agricolă și ecologică chiar și atunci când cantitățile de ploaie par normale.',
+          source:
+            'Reanaliza ERA5-Land a Serviciului Copernicus pentru schimbări climatice (ECMWF), pe o grilă de 0,1° (aproximativ 9 km), cu date pentru 2000–2023 în acest tablou de bord și actualizată lunar la sursă. Utilizare liberă conform licenței de utilizare a produselor Copernicus (DOI 10.24381/cds.68d2bb30).',
+          limits:
+            'Este o estimare de model, nu o măsurătoare directă, iar valorile depind de tipul de sol. Încrederea este medie pentru valorile absolute și mai mare pentru schimbările în timp.',
+        },
+        financial_absorption: {
+          tags: ['Indicator de rezultat al adaptării', 'Inundații, furtuni, incendii de vegetație, valuri de căldură', '%'],
+          measures:
+            'Proporția din pierderile economice totale ale unui dezastru climatic care a fost acoperită de asigurări: pierderi asigurate împărțite la pierderile totale × 100, pe regiune, pericol și anul evenimentului. Sunt folosite doar evenimentele care raportează ambele valori.',
+          how: 'O pondere ridicată înseamnă că cea mai mare parte a pierderilor unui dezastru a fost asigurată, deci refacerea este finanțată. O pondere scăzută arată un deficit de protecție: costul cade pe gospodării, firme și bugete publice.',
+          source:
+            'Daune totale și asigurate din EM-DAT (CRED / UCLouvain), la nivel european și rezumate pentru cele 12 regiuni-pilot și pe țări, pentru evenimente din 2000 încoace. Gratuit pentru uz necomercial, cu înregistrare.',
+          limits:
+            'Doar aproximativ 9% dintre evenimentele europene raportează ambele valori, deci majoritatea perechilor regiune-an sunt goale. EM-DAT nu împarte pierderea unui dezastru pe regiuni, așa că întreaga pierdere este atribuită fiecărei regiuni-pilot afectate. Estimările pierderilor sunt incerte și raportate cu întârziere.',
+        },
+      },
+      guide: {
+        title: 'Cum folosiți tabloul de bord',
+        intro:
+          'Această pagină este ghidul dumneavoastră. Explică cum este organizat tabloul de bord și cum se citesc indicatorii lui. Tabloul de bord în sine se deschide după autentificare.',
+        steps: [
+          { title: 'Citiți ghidul', text: 'Începeți cu casetele indicatorilor de mai jos. Fiecare explică ce se măsoară, cum se interpretează și ce date folosește, astfel încât graficele să aibă sens mai târziu.' },
+          { title: 'Autentificați-vă', text: 'Folosiți butonul Autentificare din partea de sus pentru a deschide tabloul de bord. Oferă acces la aceiași indicatori, cu grafice, hărți și comparații.' },
+          { title: 'Alegeți și aplicați filtrele', text: 'Pe pagina Prezentare generală alegeți o regiune (sau toate), un pericol, un indicator și o perioadă, apoi aplicați. Toate celelalte pagini urmează alegerea dumneavoastră.' },
+          { title: 'Explorați și comparați', text: 'Priviți graficul și cifrele-cheie, uitați-vă la hartă, comparați regiunile una lângă alta, apoi citiți alertele care corespund selecției dumneavoastră.' },
+        ],
+        containsTitle: 'Ce conține tabloul de bord',
+        contains: [
+          { title: 'Prezentare generală', text: 'Filtre, un grafic al indicatorului pe regiune și an, cifre-cheie (ultima valoare, tendința, anul extrem) și, pentru finanțe, lista dezastrelor din spatele cifrelor.' },
+          { title: 'Hartă', text: 'Cele 12 regiuni-pilot colorate după ultima valoare a indicatorului ales. Pentru indicatorul financiar puteți trece la o hartă pe țări.' },
+          { title: 'Comparare', text: 'Mai multe regiuni într-un singur grafic, pentru a vedea care sunt mai calde, mai uscate sau mai bine asigurate și cum se schimbă în timp.' },
+          { title: 'Alerte', text: 'Mesaje automate construite din date, de exemplu căldură sau ploaie neobișnuită, o pondere asigurată scăzută sau o pierdere mare neasigurată.' },
+          { title: 'Date', text: 'Fișa completă a fiecărui indicator: furnizor, scară spațială, acoperire temporală, licență, calitate și modul de calcul.' },
+        ],
+        regionsNote:
+          'Acoperire: 12 regiuni-pilot din Europa (Normandia, Țara Bascilor, Veneto, Bavaria, Košice, Cluj, Attica, Zeelanda, Valonia, Andaluzia, Tesalia, Alentejo) și patru indicatori.',
+        readTitle: 'Sfaturi pentru citirea rezultatelor',
+        read: [
+          'Un gol într-un grafic înseamnă că nu există date pentru acea regiune și acel an, nu o valoare egală cu zero.',
+          'Valorile regionale sunt medii pe întreaga regiune, deci extremele locale sunt mai mari sau mai mici.',
+          'Tendințele sunt schimbări pe deceniu; seriile scurte oferă tendințe mai puțin fiabile.',
+          'Verificați întotdeauna pagina „Date” pentru sursă și limite înainte de a cita o cifră.',
+        ],
+      },
+    },
+  },
 }
