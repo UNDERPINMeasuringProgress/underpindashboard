@@ -11,7 +11,7 @@ export const HOME_TRANSLATIONS = {
     indicatorsPage: {
       alpha: 'This is the alpha version of the dashboard, not the final version. It will be refined based on your feedback.',
       subtitle:
-        'There are two ways into the UNDERPIN dashboard. This page is the guidebook: how the dashboard works, what it contains and how to read each indicator. The second entry point is the dashboard itself, available after login, where you explore the same indicators by region, hazard and period.',
+        'There are two ways into the UNDERPIN dashboard. This page shows how the dashboard works, what it contains and how to read each indicator. The second entry point is the dashboard itself, available after login, where you explore the same indicators by region, hazard and period.',
       listTitle: 'Indicators',
       listIntro: 'Select an indicator to read what it measures, what the data shows, how to interpret it and where it comes from.',
       map: {
@@ -695,7 +695,7 @@ export const HOME_TRANSLATIONS = {
     indicatorsPage: {
       alpha: 'Aceasta este versiunea alfa a tabloului de bord, nu versiunea finală. Va fi îmbunătățită pe baza feedbackului dumneavoastră.',
       subtitle:
-        'Există două moduri de a intra în tabloul de bord UNDERPIN. Această pagină este ghidul: cum funcționează tabloul de bord, ce conține și cum se citește fiecare indicator. A doua intrare este tabloul de bord în sine, disponibil după autentificare, unde explorați aceiași indicatori pe regiuni, pericole și perioade.',
+        'Există două moduri de a intra în tabloul de bord UNDERPIN. Această pagină arată cum funcționează tabloul de bord, ce conține și cum se citește fiecare indicator. A doua intrare este tabloul de bord în sine, disponibil după autentificare, unde explorați aceiași indicatori pe regiuni, pericole și perioade.',
       listTitle: 'Indicatori',
       listIntro: 'Selectați un indicator pentru a citi ce măsoară, ce arată datele, cum se interpretează și de unde provine.',
       map: {
