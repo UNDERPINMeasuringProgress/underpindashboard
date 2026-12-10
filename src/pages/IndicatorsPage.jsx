@@ -114,7 +114,7 @@ function useFiles(specs) {
   return [a, b, c, d].slice(0, specs.length)
 }
 
-function IndicatorBox({ item }) {
+function IndicatorBox({ item, highlighted }) {
   const { t } = useLanguage()
   const [open, setOpen] = useState(false)
   const states = useFiles(item.files)
@@ -134,7 +134,7 @@ function IndicatorBox({ item }) {
   const Icon = ICONS[item.key]
 
   return (
-    <article className={`ind-card${open ? ' ind-card--open' : ''}`}>
+    <article className={`ind-card${open ? ' ind-card--open' : ''}${highlighted ? ' ind-card--highlight' : ''}`}>
       <button type="button" className="ind-card__top" onClick={() => setOpen((o) => !o)} aria-expanded={open}>
         <span className="card-icon card-icon--lg">{Icon ? <Icon width="26" height="26" /> : null}</span>
         <span className="ind-card__title">
@@ -171,11 +171,13 @@ function IndicatorBox({ item }) {
   )
 }
 
-function IndicatorsPage() {
+// `highlight`: optional Set of indicator keys to colour (those of the region
+// selected on the map).
+function IndicatorsPage({ highlight }) {
   return (
     <div className="ind-list">
       {INDICATORS.map((item) => (
-        <IndicatorBox key={item.key} item={item} />
+        <IndicatorBox key={item.key} item={item} highlighted={Boolean(highlight?.has(item.key))} />
       ))}
     </div>
   )

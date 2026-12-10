@@ -7,11 +7,26 @@
 
 export const HOME_TRANSLATIONS = {
   EN: {
+    recipe: { mapCaptionReal: 'Satellite view of the case region' },
     indicatorsPage: {
+      alpha: 'This is the alpha version of the dashboard, not the final version. It will be refined based on your feedback.',
       subtitle:
         'There are two ways into the UNDERPIN dashboard. This page is the guidebook: how the dashboard works, what it contains and how to read each indicator. The second entry point is the dashboard itself, available after login, where you explore the same indicators by region, hazard and period.',
       listTitle: 'Indicators',
       listIntro: 'Select an indicator to read what it measures, what the data shows, how to interpret it and where it comes from.',
+      map: {
+        title: 'Explore the pilot regions',
+        intro:
+          'Click a region (or its orange dot) to see the hazards that affect it, the indicators that describe them and their latest value. The matching indicators are highlighted in the list below.',
+        noValue: 'no data',
+        popupNote: 'Latest available value of each indicator.',
+        highlighted: 'Highlighted: indicators available for {region}.',
+        clear: 'Clear selection',
+        loginSentence: 'Want more detail? Log in to the dashboard to explore these indicators by region, hazard and period.',
+        challengesTitle: 'Adaptation challenges',
+        challengesIntro:
+          'Pick a challenge to see the adaptation cases linked to it, then open a case to read its risk factors, actions, results and lessons. The case studies are illustrative examples.',
+      },
       labels: {
         measures: 'What it measures',
         shows: 'What the data shows',
@@ -106,11 +121,26 @@ export const HOME_TRANSLATIONS = {
   },
 
   FR: {
+    recipe: { mapCaptionReal: 'Vue satellite de la région du cas' },
     indicatorsPage: {
+      alpha: 'Ceci est la version alpha du tableau de bord, et non la version finale. Elle sera améliorée en fonction de vos retours.',
       subtitle:
         'Il y a deux façons d’entrer dans le tableau de bord UNDERPIN. Cette page est le guide : comment fonctionne le tableau de bord, ce qu’il contient et comment lire chaque indicateur. La seconde entrée est le tableau de bord lui-même, accessible après connexion, où vous explorez les mêmes indicateurs par région, aléa et période.',
       listTitle: 'Indicateurs',
       listIntro: 'Sélectionnez un indicateur pour lire ce qu’il mesure, ce que montrent les données, comment l’interpréter et d’où il vient.',
+      map: {
+        title: 'Explorer les régions pilotes',
+        intro:
+          'Cliquez sur une région (ou sur son point orange) pour voir les aléas qui la touchent, les indicateurs qui les décrivent et leur dernière valeur. Les indicateurs correspondants sont surlignés dans la liste ci-dessous.',
+        noValue: 'pas de données',
+        popupNote: 'Dernière valeur disponible de chaque indicateur.',
+        highlighted: 'En surbrillance : indicateurs disponibles pour {region}.',
+        clear: 'Effacer la sélection',
+        loginSentence: 'Envie de plus de détails ? Connectez-vous au tableau de bord pour explorer ces indicateurs par région, aléa et période.',
+        challengesTitle: 'Défis d’adaptation',
+        challengesIntro:
+          'Choisissez un défi pour voir les cas d’adaptation associés, puis ouvrez un cas pour lire ses facteurs de risque, ses actions, ses résultats et ses enseignements. Les études de cas sont des exemples illustratifs.',
+      },
       labels: {
         measures: 'Ce qu’il mesure',
         shows: 'Ce que montrent les données',
@@ -205,11 +235,26 @@ export const HOME_TRANSLATIONS = {
   },
 
   ES: {
+    recipe: { mapCaptionReal: 'Vista satelital de la región del caso' },
     indicatorsPage: {
+      alpha: 'Esta es la versión alfa del panel, no la versión final. Se irá mejorando según sus comentarios.',
       subtitle:
         'Hay dos formas de entrar en el panel de UNDERPIN. Esta página es la guía: cómo funciona el panel, qué contiene y cómo leer cada indicador. La segunda entrada es el propio panel, disponible tras iniciar sesión, donde se exploran los mismos indicadores por región, peligro y periodo.',
       listTitle: 'Indicadores',
       listIntro: 'Seleccione un indicador para leer qué mide, qué muestran los datos, cómo interpretarlo y de dónde procede.',
+      map: {
+        title: 'Explore las regiones piloto',
+        intro:
+          'Haga clic en una región (o en su punto naranja) para ver los peligros que la afectan, los indicadores que los describen y su último valor. Los indicadores correspondientes se resaltan en la lista de abajo.',
+        noValue: 'sin datos',
+        popupNote: 'Último valor disponible de cada indicador.',
+        highlighted: 'Resaltados: indicadores disponibles para {region}.',
+        clear: 'Borrar selección',
+        loginSentence: '¿Quiere más detalles? Inicie sesión en el panel para explorar estos indicadores por región, peligro y periodo.',
+        challengesTitle: 'Retos de adaptación',
+        challengesIntro:
+          'Elija un reto para ver los casos de adaptación asociados y abra un caso para leer sus factores de riesgo, acciones, resultados y lecciones. Los estudios de caso son ejemplos ilustrativos.',
+      },
       labels: {
         measures: 'Qué mide',
         shows: 'Qué muestran los datos',
@@ -304,11 +349,26 @@ export const HOME_TRANSLATIONS = {
   },
 
   IT: {
+    recipe: { mapCaptionReal: 'Vista satellitare della regione del caso' },
     indicatorsPage: {
+      alpha: 'Questa è la versione alfa della dashboard, non quella finale. Sarà perfezionata in base ai vostri feedback.',
       subtitle:
         'Ci sono due modi per accedere alla dashboard UNDERPIN. Questa pagina è la guida: come funziona la dashboard, cosa contiene e come leggere ogni indicatore. Il secondo accesso è la dashboard stessa, disponibile dopo il login, dove si esplorano gli stessi indicatori per regione, pericolo e periodo.',
       listTitle: 'Indicatori',
       listIntro: 'Seleziona un indicatore per leggere cosa misura, cosa mostrano i dati, come interpretarlo e da dove proviene.',
+      map: {
+        title: 'Esplora le regioni pilota',
+        intro:
+          'Fai clic su una regione (o sul suo punto arancione) per vedere i pericoli che la interessano, gli indicatori che li descrivono e il loro ultimo valore. Gli indicatori corrispondenti sono evidenziati nell’elenco qui sotto.',
+        noValue: 'nessun dato',
+        popupNote: 'Ultimo valore disponibile di ogni indicatore.',
+        highlighted: 'Evidenziati: indicatori disponibili per {region}.',
+        clear: 'Cancella selezione',
+        loginSentence: 'Vuoi più dettagli? Accedi alla dashboard per esplorare questi indicatori per regione, pericolo e periodo.',
+        challengesTitle: 'Sfide di adattamento',
+        challengesIntro:
+          'Scegli una sfida per vedere i casi di adattamento collegati, poi apri un caso per leggerne i fattori di rischio, le azioni, i risultati e gli insegnamenti. Gli studi di caso sono esempi illustrativi.',
+      },
       labels: {
         measures: 'Cosa misura',
         shows: 'Cosa mostrano i dati',
@@ -403,11 +463,26 @@ export const HOME_TRANSLATIONS = {
   },
 
   DE: {
+    recipe: { mapCaptionReal: 'Satellitenansicht der Fallregion' },
     indicatorsPage: {
+      alpha: 'Dies ist die Alpha-Version des Dashboards, nicht die endgültige Version. Sie wird anhand Ihres Feedbacks weiterentwickelt.',
       subtitle:
         'Es gibt zwei Wege ins UNDERPIN-Dashboard. Diese Seite ist der Leitfaden: wie das Dashboard funktioniert, was es enthält und wie jeder Indikator zu lesen ist. Der zweite Zugang ist das Dashboard selbst, nach dem Login verfügbar, wo Sie dieselben Indikatoren nach Region, Gefahr und Zeitraum erkunden.',
       listTitle: 'Indikatoren',
       listIntro: 'Wählen Sie einen Indikator, um zu lesen, was er misst, was die Daten zeigen, wie er zu interpretieren ist und woher er stammt.',
+      map: {
+        title: 'Pilotregionen erkunden',
+        intro:
+          'Klicken Sie auf eine Region (oder ihren orangefarbenen Punkt), um die dort wirksamen Gefahren, die zugehörigen Indikatoren und deren letzten Wert zu sehen. Die passenden Indikatoren sind in der Liste unten hervorgehoben.',
+        noValue: 'keine Daten',
+        popupNote: 'Letzter verfügbarer Wert jedes Indikators.',
+        highlighted: 'Hervorgehoben: Indikatoren, die für {region} verfügbar sind.',
+        clear: 'Auswahl aufheben',
+        loginSentence: 'Mehr Details gewünscht? Melden Sie sich im Dashboard an, um diese Indikatoren nach Region, Gefahr und Zeitraum zu erkunden.',
+        challengesTitle: 'Anpassungsherausforderungen',
+        challengesIntro:
+          'Wählen Sie eine Herausforderung, um die zugehörigen Anpassungsfälle zu sehen, und öffnen Sie dann einen Fall, um Risikofaktoren, Maßnahmen, Ergebnisse und Erkenntnisse zu lesen. Die Fallstudien sind anschauliche Beispiele.',
+      },
       labels: {
         measures: 'Was er misst',
         shows: 'Was die Daten zeigen',
@@ -502,11 +577,26 @@ export const HOME_TRANSLATIONS = {
   },
 
   EL: {
+    recipe: { mapCaptionReal: 'Δορυφορική άποψη της περιοχής της περίπτωσης' },
     indicatorsPage: {
+      alpha: 'Αυτή είναι η έκδοση άλφα του πίνακα ελέγχου, όχι η τελική έκδοση. Θα βελτιωθεί με βάση τα σχόλιά σας.',
       subtitle:
         'Υπάρχουν δύο τρόποι για να μπείτε στον πίνακα ελέγχου UNDERPIN. Αυτή η σελίδα είναι ο οδηγός: πώς λειτουργεί ο πίνακας, τι περιέχει και πώς διαβάζεται κάθε δείκτης. Η δεύτερη είσοδος είναι ο ίδιος ο πίνακας, διαθέσιμος μετά τη σύνδεση, όπου εξερευνάτε τους ίδιους δείκτες ανά περιοχή, κίνδυνο και περίοδο.',
       listTitle: 'Δείκτες',
       listIntro: 'Επιλέξτε έναν δείκτη για να διαβάσετε τι μετρά, τι δείχνουν τα δεδομένα, πώς ερμηνεύεται και από πού προέρχεται.',
+      map: {
+        title: 'Εξερευνήστε τις πιλοτικές περιοχές',
+        intro:
+          'Κάντε κλικ σε μια περιοχή (ή στην πορτοκαλί κουκκίδα της) για να δείτε τους κινδύνους που την αφορούν, τους δείκτες που τους περιγράφουν και την τελευταία τιμή τους. Οι αντίστοιχοι δείκτες επισημαίνονται στη λίστα παρακάτω.',
+        noValue: 'χωρίς δεδομένα',
+        popupNote: 'Τελευταία διαθέσιμη τιμή κάθε δείκτη.',
+        highlighted: 'Επισημασμένοι: δείκτες διαθέσιμοι για την περιοχή {region}.',
+        clear: 'Εκκαθάριση επιλογής',
+        loginSentence: 'Θέλετε περισσότερες λεπτομέρειες; Συνδεθείτε στον πίνακα ελέγχου για να εξερευνήσετε αυτούς τους δείκτες ανά περιοχή, κίνδυνο και περίοδο.',
+        challengesTitle: 'Προκλήσεις προσαρμογής',
+        challengesIntro:
+          'Επιλέξτε μια πρόκληση για να δείτε τις σχετικές περιπτώσεις προσαρμογής και ανοίξτε μια περίπτωση για να διαβάσετε τους παράγοντες κινδύνου, τις ενέργειες, τα αποτελέσματα και τα διδάγματα. Οι μελέτες περίπτωσης είναι ενδεικτικά παραδείγματα.',
+      },
       labels: {
         measures: 'Τι μετρά',
         shows: 'Τι δείχνουν τα δεδομένα',
@@ -601,11 +691,26 @@ export const HOME_TRANSLATIONS = {
   },
 
   RO: {
+    recipe: { mapCaptionReal: 'Vedere prin satelit a regiunii cazului' },
     indicatorsPage: {
+      alpha: 'Aceasta este versiunea alfa a tabloului de bord, nu versiunea finală. Va fi îmbunătățită pe baza feedbackului dumneavoastră.',
       subtitle:
         'Există două moduri de a intra în tabloul de bord UNDERPIN. Această pagină este ghidul: cum funcționează tabloul de bord, ce conține și cum se citește fiecare indicator. A doua intrare este tabloul de bord în sine, disponibil după autentificare, unde explorați aceiași indicatori pe regiuni, pericole și perioade.',
       listTitle: 'Indicatori',
       listIntro: 'Selectați un indicator pentru a citi ce măsoară, ce arată datele, cum se interpretează și de unde provine.',
+      map: {
+        title: 'Explorați regiunile-pilot',
+        intro:
+          'Faceți clic pe o regiune (sau pe punctul ei portocaliu) pentru a vedea pericolele care o afectează, indicatorii care le descriu și ultima lor valoare. Indicatorii corespunzători sunt evidențiați în lista de mai jos.',
+        noValue: 'fără date',
+        popupNote: 'Ultima valoare disponibilă a fiecărui indicator.',
+        highlighted: 'Evidențiați: indicatorii disponibili pentru {region}.',
+        clear: 'Șterge selecția',
+        loginSentence: 'Doriți mai multe detalii? Autentificați-vă în tabloul de bord pentru a explora acești indicatori pe regiuni, pericole și perioade.',
+        challengesTitle: 'Provocări de adaptare',
+        challengesIntro:
+          'Alegeți o provocare pentru a vedea cazurile de adaptare asociate, apoi deschideți un caz pentru a citi factorii de risc, acțiunile, rezultatele și lecțiile. Studiile de caz sunt exemple ilustrative.',
+      },
       labels: {
         measures: 'Ce măsoară',
         shows: 'Ce arată datele',

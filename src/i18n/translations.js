@@ -5,34 +5,13 @@
 
 import { EXTRA_TRANSLATIONS } from './translations.extra.js'
 import { HOME_TRANSLATIONS } from './translations.home.js'
+import { RO_TRANSLATIONS } from './translations.ro.js'
 
 export const LANGUAGES = [
   { code: 'EN', label: 'English', dir: 'ltr' },
-  { code: 'BG', label: 'Български', dir: 'ltr' },
-  { code: 'HR', label: 'Hrvatski', dir: 'ltr' },
-  { code: 'CS', label: 'Čeština', dir: 'ltr' },
-  { code: 'DA', label: 'Dansk', dir: 'ltr' },
-  { code: 'NL', label: 'Nederlands', dir: 'ltr' },
-  { code: 'ET', label: 'Eesti', dir: 'ltr' },
-  { code: 'FI', label: 'Suomi', dir: 'ltr' },
-  { code: 'FR', label: 'Français', dir: 'ltr' },
-  { code: 'DE', label: 'Deutsch', dir: 'ltr' },
-  { code: 'EL', label: 'Ελληνικά', dir: 'ltr' },
-  { code: 'HU', label: 'Magyar', dir: 'ltr' },
-  { code: 'GA', label: 'Gaeilge', dir: 'ltr' },
-  { code: 'IT', label: 'Italiano', dir: 'ltr' },
-  { code: 'LV', label: 'Latviešu', dir: 'ltr' },
-  { code: 'LT', label: 'Lietuvių', dir: 'ltr' },
-  { code: 'MT', label: 'Malti', dir: 'ltr' },
-  { code: 'PL', label: 'Polski', dir: 'ltr' },
-  { code: 'PT', label: 'Português', dir: 'ltr' },
+  // Only English and Romanian are offered for now. The other translations are
+  // still in this folder: add a language back by listing it here again.
   { code: 'RO', label: 'Română', dir: 'ltr' },
-  { code: 'SK', label: 'Slovenčina', dir: 'ltr' },
-  { code: 'SL', label: 'Slovenščina', dir: 'ltr' },
-  { code: 'ES', label: 'Español', dir: 'ltr' },
-  { code: 'SV', label: 'Svenska', dir: 'ltr' },
-  { code: 'ZH', label: '中文', dir: 'ltr' },
-  { code: 'AR', label: 'العربية', dir: 'rtl' },
 ]
 
 const en = {
@@ -6801,6 +6780,9 @@ function deepMergeTranslations(base, extra) {
 export const TRANSLATIONS = Object.fromEntries(
   Object.entries(BASE_TRANSLATIONS).map(([lang, dict]) => [
     lang,
-    deepMergeTranslations(deepMergeTranslations(dict, EXTRA_TRANSLATIONS[lang]), HOME_TRANSLATIONS[lang]),
+    deepMergeTranslations(
+      deepMergeTranslations(deepMergeTranslations(dict, EXTRA_TRANSLATIONS[lang]), HOME_TRANSLATIONS[lang]),
+      RO_TRANSLATIONS[lang],
+    ),
   ]),
 )

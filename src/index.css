@@ -3957,6 +3957,66 @@ h1, h2, h3, h4 {
 .risk-card .risk-card__label { padding-right: 52px; font-size: 14px; }
 .risk-card .risk-card__value { font-size: 30px; }
 
+/* Alpha-version disclaimer */
+.alpha-note {
+  display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+  margin: 40px 0 0; padding: 16px 20px; border-radius: 14px;
+  background: #fff3d6; border: 2px solid #e8a317;
+}
+/* Dark, high-contrast text on the light amber background */
+.alpha-note .alpha-note__text { color: #1f1500; font-size: 16px; font-weight: 600; line-height: 1.5; }
+.alpha-note__tag {
+  background: #b45309; color: #ffffff; font-size: 13px; font-weight: 800; letter-spacing: 0.1em;
+  padding: 4px 12px; border-radius: 999px;
+}
+.alpha-note--dash { margin: 32px 0 0; }
+
+/* Satellite map in a case study */
+.case-map { width: 100%; height: 250px; border-radius: 12px; overflow: hidden; z-index: 0; }
+.map-panel .case-map + .map-caption { margin-top: 10px; }
+
+/* Public home: challenges -> adaptation cases */
+.challenge-tile--active .challenge-card {
+  outline: 3px solid var(--challenge-color, var(--color-primary));
+  outline-offset: 2px;
+}
+.challenge-cases { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--color-border); }
+.challenge-cases__title { margin: 0 0 6px; font-size: 24px; color: var(--color-text-dark); }
+.challenge-cases__intro { margin: 0 0 18px; font-size: 16px; line-height: 1.7; color: #4a5568; }
+
+/* Public home: map, highlighted indicators, log-in call to action */
+.map-container--home { height: 560px; margin-bottom: 8px; }
+.ind-card--highlight {
+  border-color: #f0672d;
+  box-shadow: 0 0 0 3px rgba(240, 103, 45, 0.25);
+  background: #fff7f2;
+}
+.ind-card--highlight .card-icon { background: #fde3d6; color: #f0672d; }
+.ind-highlight-note {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 12px;
+  margin: 0 0 16px; padding: 10px 16px; border-radius: 12px;
+  background: #fff1e9; color: #8a3a12; font-size: 15px; font-weight: 600;
+}
+.ind-highlight-note button {
+  background: none; border: 0; cursor: pointer; padding: 0; font: inherit; font-weight: 600;
+  color: var(--color-primary); text-decoration: underline;
+}
+.login-cta {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px;
+  padding: 22px 26px; border-radius: 16px; background: #fff; border: 1px solid var(--color-border);
+}
+.login-cta p { margin: 0; font-size: 18px; font-weight: 600; color: var(--color-text-dark); }
+.region-popup { font-size: 14px; line-height: 1.45; min-width: 230px; }
+.region-popup h3 { margin: 0 0 8px; font-size: 17px; }
+.region-popup__hazard { margin-bottom: 8px; }
+.region-popup__hazard h4 {
+  margin: 0 0 3px; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: #f0672d;
+}
+.region-popup ul { margin: 0; padding-left: 18px; }
+.region-popup li { margin-bottom: 4px; }
+.region-popup li span { color: #5b6573; }
+.region-popup__note { margin: 8px 0 0; font-size: 12px; color: #5b6573; }
+
 /* Round tinted icon badge shown next to the guide and indicator cards */
 .card-icon {
   display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;

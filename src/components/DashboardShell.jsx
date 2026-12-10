@@ -75,7 +75,13 @@ function DashboardShell({ active = 'overview', onNavigate, onLogout, children })
           </button>
         </header>
 
-        <main className="dash-content">{children}</main>
+        <main className="dash-content">
+          {children}
+          <p className="alpha-note alpha-note--dash">
+            <span className="alpha-note__tag">ALPHA</span>
+            <span className="alpha-note__text">{t('indicatorsPage.alpha')}</span>
+          </p>
+        </main>
       </div>
 
       <ChatWidget open={chatOpen} onClose={() => setChatOpen(false)} />

@@ -8,10 +8,13 @@ const NO_DATA_COLOR = '#e2e6ee'
 // their official boundaries (GeoJSON) and filled by `colorFor(regionKey)`.
 // Hovering a region shows `tooltipFor(regionKey)`. If `selectedRegion` is one
 // of the regions the map zooms to it and outlines it; otherwise it fits all.
-function RegionMap({ geojson, colorFor, tooltipFor, selectedRegion }) {
+// Optional: `popupFor(regionKey)` returns HTML shown in a popup on click, and
+// `onRegionClick(regionKey)` is called when a region is clicked.
+function RegionMap({ geojson, colorFor, tooltipFor, selectedRegion, popupFor, onRegionClick }) {
   const containerRef = useRef(null)
   const mapRef = useRef(null)
   const layerRef = useRef(null)
+  const markersRef = useRef(null)
 
   // Create the map once.
   useEffect(() => {
@@ -52,6 +55,7 @@ function RegionMap({ geojson, colorFor, tooltipFor, selectedRegion }) {
       map.remove()
       mapRef.current = null
       layerRef.current = null
+      markersRef.current = null
     }
   }, [])
 
@@ -73,10 +77,41 @@ function RegionMap({ geojson, colorFor, tooltipFor, selectedRegion }) {
         }
       },
       onEachFeature: (feature, featureLayer) => {
-        featureLayer.bindTooltip(tooltipFor(feature.properties.region), { sticky: true })
+        const key = feature.properties.region
+        featureLayer.bindTooltip(tooltipFor(key), { sticky: true })
+        // Optional click behaviour (public home map): a popup with details.
+        if (popupFor) featureLayer.bindPopup(popupFor(key), { maxWidth: 340 })
+        if (onRegionClick) featureLayer.on('click', () => onRegionClick(key))
       },
     }).addTo(map)
     layerRef.current = layer
+
+    // With popups, also draw one clickable dot per region so that small regions
+    // (Zeeland, Košice, Cluj...) are easy to hit at the Europe-wide zoom.
+    if (markersRef.current) markersRef.current.remove()
+    markersRef.current = null
+    if (popupFor) {
+      const groups = {}
+      layer.eachLayer((l) => {
+        const key = l.feature.properties.region
+        ;(groups[key] = groups[key] || []).push(l)
+      })
+      const markers = L.layerGroup().addTo(map)
+      Object.entries(groups).forEach(([key, layers]) => {
+        const center = L.featureGroup(layers).getBounds().getCenter()
+        const dot = L.circleMarker(center, {
+          radius: 9,
+          fillColor: '#f0672d',
+          fillOpacity: 1,
+          color: '#ffffff',
+          weight: 2.5,
+        }).addTo(markers)
+        dot.bindTooltip(tooltipFor(key), { direction: 'top' })
+        dot.bindPopup(popupFor(key), { maxWidth: 340 })
+        if (onRegionClick) dot.on('click', () => onRegionClick(key))
+      })
+      markersRef.current = markers
+    }
 
     const selectedLayers = []
     layer.eachLayer((l) => {
@@ -86,7 +121,7 @@ function RegionMap({ geojson, colorFor, tooltipFor, selectedRegion }) {
       ? L.featureGroup(selectedLayers).getBounds()
       : layer.getBounds()
     if (bounds.isValid()) map.fitBounds(bounds, { padding: [30, 30], maxZoom: 8 })
-  }, [geojson, colorFor, tooltipFor, selectedRegion])
+  }, [geojson, colorFor, tooltipFor, selectedRegion, popupFor, onRegionClick])
 
   return <div ref={containerRef} className="real-map" />
 }

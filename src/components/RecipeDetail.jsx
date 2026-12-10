@@ -1,4 +1,3 @@
-import MapPlaceholder from './MapPlaceholder.jsx'
 import IngredientGroup from './IngredientGroup.jsx'
 import Timeline from './Timeline.jsx'
 import ResultTile from './ResultTile.jsx'
@@ -37,20 +36,12 @@ function RecipeDetail({ challenge, recipe, onClose, onSelectRecipe }) {
       <div className="section-eyebrow">
         <span>01 - {t('recipe.section1')}</span>
       </div>
-      <div className="two-col">
-        <div className="panel challenge-copy">
-          <p>{detail.intro}</p>
-          <div className="stat-tile">
-            <div className="stat-tile__label">{detail.baseline.label}</div>
-            <div className="stat-tile__value">{detail.baseline.value}</div>
-            <div className="stat-tile__note">{detail.baseline.note}</div>
-          </div>
-        </div>
-        <div className="panel map-panel">
-          <MapPlaceholder seed={recipe.id} color={challenge.color} />
-          <div className="map-caption">
-            {detail.region} · {t('recipe.mapCaption')}
-          </div>
+      <div className="panel challenge-copy">
+        <p>{detail.intro}</p>
+        <div className="stat-tile">
+          <div className="stat-tile__label">{detail.baseline.label}</div>
+          <div className="stat-tile__value">{detail.baseline.value}</div>
+          <div className="stat-tile__note">{detail.baseline.note}</div>
         </div>
       </div>
 
